@@ -1,0 +1,28 @@
+# Dataset y datos generados
+data/raw/
+data/processed/
+
+# Resultados pesados o generados automáticamente
+results/
+models/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos de configuración local
+.env
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
